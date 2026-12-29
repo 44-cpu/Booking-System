@@ -1,6 +1,6 @@
-# Booking System
+# Raasta Booking System
 
-Booking System (Raasta) is a coach booking web application. Passengers can browse routes and
+Raasta Booking System is a coach booking web application. Passengers can browse routes and
 trips, check seat availability, view the coach layout, and book, view, edit,
 or cancel bookings. Staff endpoints support a booking manifest and moving a
 booking to another seat.
